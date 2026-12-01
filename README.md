@@ -1,4 +1,4 @@
-# SnapConverter-GTAV
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-banner-dark.svg"><img src="docs/readme-banner-light.svg" width="100%" alt="SnapConverter-GTAV: GTA V Snapmatic to JPEG, in your browser"></picture></p>
 
 Convert GTA V Snapmatic photos to JPEG, locally and privately. No upload required.
 
